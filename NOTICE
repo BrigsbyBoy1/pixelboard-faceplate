@@ -1,0 +1,12 @@
+Pixel Board
+Copyright (c) 2026, the Pixel Board contributors
+
+This project uses the JSAUX Pixel Matrix panel protocol as documented
+by the pixel-faceplate project:
+
+    hodapp/pixel-faceplate — https://github.com/hodapp/pixel-faceplate
+    Copyright (c) Eli Hodapp
+    Licensed under the BSD-3-Clause License
+
+bridge/panel.py is an independent implementation of that documented
+protocol. No code from pixel-faceplate is redistributed here.

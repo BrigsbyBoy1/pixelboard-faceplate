@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.view-state.json
+builders/*.png
+builders/*.gif
+builders/.*.png
+*-key.txt
+*.muse-github-snapshot-sync.json

@@ -1,0 +1,14 @@
+# Score specs for builders/build_scores_cycle.py — one game per line:
+#   TEAM1 SCORE1 TEAM2 SCORE2 <bottom line...>
+# The bottom line is the game clock while live ("Q3 10:56", "HALF"),
+# or "F" / "F OT" / "F 2OT" once the game is final. League labels and
+# the football possession dot are passed with --leagues / --possession
+# (see the builder's usage text).
+#
+# Example run:
+#   python3 builders/build_scores_cycle.py --leagues NFL,NFL \
+#       "NYC 24 BOS 17 Q4 2:31" "DAL 10 PHI 10 HALF"
+
+NYC 24 BOS 17 Q4 2:31
+DAL 10 PHI 10 HALF
+MIA 35 TTU 33 F 2OT

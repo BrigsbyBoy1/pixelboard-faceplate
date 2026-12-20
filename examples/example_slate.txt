@@ -1,0 +1,17 @@
+# Slate formats used by the schedule builders.
+#
+# builders/build_nfl_sunday.py — GAMES entries:
+#   (away team, home team, "kickoff time + channel")
+# Full names, scale 1, centered; away on line one, "AT <home>" on line
+# two. Example:
+#
+#   ("RIVER CITY", "PORTLAND", "1:00 PM FOX")
+#   ("CAPITAL CITY", "BAY CITY", "1:00 PM CBS")
+#   ("NORTHFIELD", "SOUTHGATE", "4:25 PM CBS")
+#
+# builders/build_games_today.py — GAMES entries:
+#   (team1, seed/rank, team2, seed/rank, "kickoff time + channel")
+# Abbreviations at scale 2; the seed/rank sits where the score will go
+# once the game is live. Example:
+#
+#   ("AAA", "11", "BBB", "6", "12:00 PM ABC")

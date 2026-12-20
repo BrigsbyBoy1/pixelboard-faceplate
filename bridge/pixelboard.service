@@ -1,0 +1,17 @@
+[Unit]
+Description=Pixel Board bridge (JSAUX Pixel Matrix panel over HTTP)
+After=network.target
+
+[Service]
+Type=simple
+# Adjust User= and the paths below to your Pi user's name and home.
+User=pi
+StateDirectory=pixelboard
+StateDirectoryMode=0700
+WorkingDirectory=/home/pi/pixelboard
+ExecStart=/usr/bin/python3 /home/pi/pixelboard/bridge.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
